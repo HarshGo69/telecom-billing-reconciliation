@@ -5,7 +5,7 @@
 | 1 | Repository and docs | Done |
 | 2 | AWS account safety and budget | Pending |
 | 3 | Data model | Done |
-| 4 | Data generator | Pending |
+| 4 | Data generator | Done |
 | 5 | Oracle setup | Pending |
 | 6 | RDS Postgres and migration | Pending |
 | 7 | IDMC loads | Pending |
