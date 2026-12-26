@@ -10,3 +10,4 @@ Finds usage that was never billed or was billed incorrectly.
 - [Architecture](docs/architecture.md)
 - [Setup](docs/setup.md)
 - [Progress](docs/progress.md)
+- [Data model](docs/data-model.md)
