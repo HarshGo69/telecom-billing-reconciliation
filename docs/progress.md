@@ -7,7 +7,7 @@
 | 3 | Data model | Done |
 | 4 | Data generator | Done |
 | 5 | Oracle setup | Done |
-| 6 | RDS Postgres and migration | Pending |
+| 6 | RDS Postgres and migration | Done |
 | 7 | IDMC loads | Pending |
 | 8 | Databricks layers | Pending |
 | 9 | Orchestration and quality checks | Pending |
